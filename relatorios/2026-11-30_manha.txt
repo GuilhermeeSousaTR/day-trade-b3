@@ -1,0 +1,19 @@
+Horário de referência: 30/11/2026 11:41 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Mon 2026-11-30 11:41 AM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 16 usable (1 under the price / volume floor); 14 candidates, 14 confirmed with real highs and lows.
+10 of 16 charts closed above their opening-range high by 11:41 AM:
+  10:20 AM  INTB3      $16.77  range 16.56 to 16.70  +0.42% over
+  10:20 AM  TIMS3      $22.42  range 21.96 to 22.34  +0.36% over
+  10:35 AM  AURE3      $13.33  range 13.17 to 13.32  +0.08% over
+  10:40 AM  LWSA3       $3.60  range 3.54 to 3.59  +0.28% over
+  10:40 AM  SMFT3      $21.24  range 20.81 to 21.21  +0.14% over
+  10:45 AM  BRKM5       $2.08  range 2.02 to 2.07  +0.48% over
+  10:50 AM  CURY3      $29.59  range 29.04 to 29.54  +0.17% over
+  10:50 AM  POMO4       $3.85  range 3.77 to 3.83  +0.52% over
+  11:00 AM  AZZA3      $16.87  range 16.44 to 16.76  +0.66% over
+  11:15 AM  ENEV3      $29.66  range 29.27 to 29.63  +0.10% over
+Wrote trader/watchlist.json (mode orb, 10 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
