@@ -196,3 +196,13 @@ data;acao;hora_entrada;entrada;stop;alvo;saida;como_terminou;resultado_pct;merca
 2026-11-30;KLBN11;15:10;17,00;16,89;17,11;16,76;stop;-1,512;sim;nao;sim;nao
 2026-11-30;SANB11;15:55;27,67;27,53;27,81;27,50;stop;-0,714;sim;nao;nao;sim
 2026-11-30;ALUP11;16:45;34,94;34,73;35,15;34,89;fechamento;-0,243;sim;nao;sim;sim
+2026-12-01;BRAV3;10:20;13,27;13,22;13,33;13,22;stop;-0,514;nao;sim;sim;sim
+2026-12-01;LWSA3;10:20;3,68;3,59;3,77;3,59;stop;-2,546;nao;sim;sim;nao
+2026-12-01;BBAS3;10:30;17,22;16,95;17,49;16,95;stop;-1,668;nao;sim;sim;nao
+2026-12-01;POMO4;10:35;3,80;3,75;3,84;3,75;stop;-1,284;nao;nao;nao;nao
+2026-12-01;BRKM5;10:40;2,04;2,01;2,06;2,01;stop;-1,325;nao;sim;nao;sim
+2026-12-01;VALE3;10:40;58,30;57,98;58,62;57,98;stop;-0,657;nao;nao;sim;nao
+2026-12-01;BRAP4;10:50;16,92;16,78;17,06;16,78;stop;-0,898;nao;nao;sim;nao
+2026-12-01;RECV3;11:40;10,68;10,57;10,79;10,57;stop;-1,083;nao;nao;sim;nao
+2026-12-01;SUZB3;11:40;52,95;52,68;53,22;52,68;stop;-0,610;nao;nao;sim;sim
+2026-12-01;USIM5;12:50;5,33;5,27;5,39;5,27;stop;-1,226;nao;nao;sim;nao

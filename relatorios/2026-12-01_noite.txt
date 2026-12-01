@@ -1,0 +1,73 @@
+Horário de referência: 01/12/2026 17:05 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Diário de sinais (início em 23/11/2026). Registrados agora: 10 sinais de 1 pregão(ões): 01/12.
+
+PLACAR ACUMULADO desde 23/11/2026:
+regra sem filtro               207 ops | acerto  51.2% | média -0.064% (IC95 -0.287 a +0.131) | ganho médio +0.87% | perda média -1.05%
+só com mercado_em_alta         166 ops | acerto  50.6% | média -0.098% (IC95 -0.212 a +0.029) | ganho médio +0.80% | perda média -1.02%
+só com volume_alto              52 ops | acerto  48.1% | média -0.129% (IC95 -0.506 a +0.098) | ganho médio +0.97% | perda média -1.14%
+só com sem_gap                 152 ops | acerto  50.0% | média -0.086% (IC95 -0.320 a +0.081) | ganho médio +0.80% | perda média -0.97%
+só com faixa_estreita          112 ops | acerto  58.0% | média +0.055% (IC95 -0.110 a +0.268) | ganho médio +0.72% | perda média -0.87%
+
+Só 7 pregão(ões) no diário: ainda é cedo. Conclusões firmes pedem uns 40 pregões (2 meses).
+Planilha completa: /home/runner/work/day-trade-b3/day-trade-b3/diario_sinais.csv (abre no Excel ou no Power BI). Não é recomendação de investimento.
+
+========================================================================
+ANÁLISE DIÁRIA (01/12/2026). Teste para frente do rompimento da abertura.
+========================================================================
+Pregões no diário: 7 de 40 necessários para a 1ª conclusão firme.
+
+1) ÚLTIMO PREGÃO (01/12)
+   10 sinais | acerto 0% | média -1,181% por operação | soma -11,81%
+   Em dinheiro de mentira: R$ 1.000 em cada sinal daria -R$ 118,11 no dia.
+   Como terminaram: stop 10
+   Melhor: BRAV3 -0,51% (stop) | Pior: LWSA3 -2,55% (stop)
+
+2) PREGÃO A PREGÃO (cada linha é um dia)
+   dia      ops   acerto      média    acumulado
+   23/11     34      44%    -0,010%       -0,01%
+   24/11     45      49%    -0,192%       -0,20%
+   25/11     56      54%    -0,115%       -0,32%
+   26/11     14      86%    +0,744%       +0,43%
+   27/11      2      50%    -0,442%       -0,02%
+   30/11     46      57%    +0,095%       +0,08%
+   01/12     10       0%    -1,181%       -1,10%
+   Dias positivos: 2 de 7 | maior queda da curva: -1,53%
+   Média dos últimos 5 pregões: -0,180% (antes deles: -0,101%)
+
+3) PARA FRENTE x BACKTEST
+   Backtest (30/07 a 19/11, 2.624 ops): média -0,082% por operação (IC95 -0,166 a -0,000)
+   Para frente (207 ops): média -0,064% | acerto 51,2%
+   IC95 para frente (sorteando dias inteiros): -0,279 a +0,155%
+   Leitura: dentro do que o backtest previa: perda pequena e constante, compatível com custo comendo o ganho.
+
+4) FILTROS (só acompanhamento: nenhum passou no teste histórico)
+   mercado_em_alta  com:  166 ops -0,098% | sem:   41 ops +0,071% | diferença -0,168 p.p.
+   volume_alto      com:   52 ops -0,129% | sem:  155 ops -0,042% | diferença -0,087 p.p.
+   sem_gap          com:  152 ops -0,086% | sem:   55 ops -0,004% | diferença -0,083 p.p.
+   faixa_estreita   com:  112 ops +0,055% | sem:   95 ops -0,205% | diferença +0,260 p.p.
+   Com menos de 40 pregões, diferenças entre filtros são quase só sorte.
+
+5) AÇÕES (soma dos resultados, só as com 3+ operações)
+   Mais ajudaram: IRBR3 +3,42% (4), CSMG3 +2,83% (3), ALUP11 +2,67% (5)
+   Mais atrapalharam: RAPT4 -4,26% (4), BBDC4 -3,78% (4), CSNA3 -3,50% (3)
+   Aviso: com poucas operações por ação, isso é ruído. Não serve para escolher ações.
+
+6) CHECK-UP
+   OK: os 6 pregão(ões) encerrados desde 23/11 estão no diário.
+   ATENÇÃO: o último pregão teve bem menos sinais que a média (10 x 30). Pode ser falha nos dados.
+
+Planilha por dia: analise/por_dia.csv. Não é recomendação de investimento.
+
+Histórico: 1 dia(s) novo(s) guardado(s) (01/12). Total no histórico: 65 pregões.
+
+S1 Momento 12-1 — teste para frente. Hoje 01/12/2026: dia comum (só acompanhamento).
+Carteira S1 atual (montada em 30/11/2026): PETR3, PRIO3, PETR4, UGPA3, SMTO3, CXSE3, FLRY3, GOAU4, BBSE3, BRAV3, GGBR4, ENEV3, VBBR3, SLCE3, RECV3, CSMG3
+Não é recomendação de investimento.
+
+F1 Valor e F2 Qualidade — teste para frente. Hoje 01/12/2026: dia comum (só acompanhamento).
+Carteira F1 atual (montada em 30/11/2026): BBDC4, CMIG4, CYRE3, DIRR3, EZTC3, LREN3, LWSA3, MOTV3, PETR3, PETR4, POMO4, RECV3, TEND3, UGPA3, USIM5, VBBR3
+Carteira F2 atual (montada em 30/11/2026): B3SA3, BBSE3, CPFE3, CURY3, CXSE3, DIRR3, MOTV3, MULT3, PETR3, PETR4, POMO4, TEND3, TOTS3, UGPA3, VBBR3, WEGE3
+Não é recomendação de investimento.
