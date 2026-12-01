@@ -1,0 +1,13 @@
+Horário de referência: 01/12/2026 12:41 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Tue 2026-12-01 12:41 PM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 23 usable (1 under the price / volume floor); 7 candidates, 7 confirmed with real highs and lows.
+4 of 23 charts closed above their opening-range high by 12:41 PM:
+  10:20 AM  LWSA3       $3.68  range 3.51 to 3.67  +0.27% over
+  10:35 AM  POMO4       $3.80  range 3.72 to 3.79  +0.26% over
+  10:40 AM  BRKM5       $2.04  range 2.00 to 2.03  +0.49% over
+  11:40 AM  RECV3      $10.68  range 10.48 to 10.67  +0.09% over
+Wrote trader/watchlist.json (mode orb, 4 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
