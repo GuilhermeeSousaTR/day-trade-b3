@@ -1,0 +1,26 @@
+Horário de referência: 03/12/2026 12:56 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Thu 2026-12-03 12:56 PM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 35 usable; 29 candidates, 29 confirmed with real highs and lows.
+17 of 35 charts closed above their opening-range high by 12:56 PM:
+  10:20 AM  POMO4       $3.50  range 3.44 to 3.49  +0.29% over
+  10:20 AM  SLCE3      $17.45  range 16.84 to 17.25  +1.16% over
+  10:30 AM  HYPE3      $23.91  range 23.72 to 23.90  +0.04% over
+  10:35 AM  RAPT4       $4.38  range 4.22 to 4.37  +0.23% over
+  10:35 AM  VAMO3       $3.10  range 3.00 to 3.09  +0.32% over
+  10:50 AM  CURY3      $27.69  range 27.35 to 27.57  +0.44% over
+  10:50 AM  CYRE3      $21.34  range 20.88 to 21.33  +0.05% over
+  10:55 AM  AZZA3      $15.10  range 14.92 to 15.09  +0.07% over
+  11:10 AM  CMIN3       $5.13  range 5.01 to 5.07  +1.18% over
+  11:15 AM  MULT3      $29.42  range 28.89 to 29.39  +0.10% over
+  11:15 AM  NATU3       $4.35  range 4.28 to 4.34  +0.23% over
+  11:25 AM  ALOS3      $28.66  range 28.39 to 28.63  +0.10% over
+  11:25 AM  CSMG3      $65.01  range 64.01 to 65.00  +0.02% over
+  11:25 AM  KLBN11     $16.16  range 16.03 to 16.12  +0.25% over
+  11:30 AM  MOTV3      $17.07  range 16.83 to 17.05  +0.12% over
+  11:30 AM  SIMH3       $6.80  range 6.68 to 6.79  +0.15% over
+  11:35 AM  ALUP11     $34.94  range 34.49 to 34.81  +0.37% over
+Wrote trader/watchlist.json (mode orb, 17 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
