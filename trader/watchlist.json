@@ -1,10 +1,10 @@
 {
   "created_by": "trader-scanner",
-  "created_at": "2026-12-07T14:40:00Z",
+  "created_at": "2026-12-08T14:36:00Z",
   "mode": "orb",
-  "as_of": "2026-12-07 11:40 BRT",
+  "as_of": "2026-12-08 11:36 BRT",
   "universe": 82,
-  "scanned": 0,
+  "scanned": 9,
   "failed": 0,
   "unconfirmed": 0,
   "source": "yahoo",
@@ -15,6 +15,46 @@
     "min_volume": 0
   },
   "note": "A scan is a list of charts that match a rule, not a list of stocks to buy.",
-  "hits": [],
+  "hits": [
+    {
+      "symbol": "POMO4",
+      "setups": [
+        "orb"
+      ],
+      "price": 3.17,
+      "at": "10:30 AM",
+      "bar_start": "10:25",
+      "bar_index": 5,
+      "or_high": 3.16,
+      "or_low": 3.09,
+      "pct_over": 0.32
+    },
+    {
+      "symbol": "AZZA3",
+      "setups": [
+        "orb"
+      ],
+      "price": 14.26,
+      "at": "10:45 AM",
+      "bar_start": "10:40",
+      "bar_index": 8,
+      "or_high": 14.1,
+      "or_low": 13.86,
+      "pct_over": 1.13
+    },
+    {
+      "symbol": "INTB3",
+      "setups": [
+        "orb"
+      ],
+      "price": 17.01,
+      "at": "10:55 AM",
+      "bar_start": "10:50",
+      "bar_index": 10,
+      "or_high": 16.95,
+      "or_low": 16.68,
+      "pct_over": 0.35
+    }
+  ],
   "offline": "varredura_5m.json"
 }

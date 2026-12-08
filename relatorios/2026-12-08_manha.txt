@@ -1,0 +1,12 @@
+Horário de referência: 08/12/2026 11:36 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Tue 2026-12-08 11:36 AM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 9 usable (1 under the price / volume floor); 4 candidates, 4 confirmed with real highs and lows.
+3 of 9 charts closed above their opening-range high by 11:36 AM:
+  10:30 AM  POMO4       $3.17  range 3.09 to 3.16  +0.32% over
+  10:45 AM  AZZA3      $14.26  range 13.86 to 14.10  +1.13% over
+  10:55 AM  INTB3      $17.01  range 16.68 to 16.95  +0.35% over
+Wrote trader/watchlist.json (mode orb, 3 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
