@@ -1,0 +1,9 @@
+Horário de referência: 11/12/2026 12:05 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Fri 2026-12-11 12:05 PM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 0 usable; 0 candidates, 0 confirmed with real highs and lows.
+No chart closed above its opening-range high by 12:05 PM.
+Wrote trader/watchlist.json (mode orb, 0 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
