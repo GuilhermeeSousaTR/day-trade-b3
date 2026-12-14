@@ -1,0 +1,13 @@
+Horário de referência: 14/12/2026 12:26 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Mon 2026-12-14 12:26 PM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 13 usable (1 under the price / volume floor); 8 candidates, 8 confirmed with real highs and lows.
+4 of 13 charts closed above their opening-range high by 12:26 PM:
+  11:30 AM  NATU3       $4.20  range 4.12 to 4.18  +0.48% over
+  11:35 AM  MBRF3      $18.10  range 17.76 to 18.05  +0.28% over
+  12:05 PM  AURE3      $11.74  range 11.56 to 11.73  +0.09% over
+  12:05 PM  MOTV3      $15.96  range 15.79 to 15.95  +0.06% over
+Wrote trader/watchlist.json (mode orb, 4 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
