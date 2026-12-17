@@ -1,0 +1,30 @@
+Horário de referência: 17/12/2026 11:17 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Thu 2026-12-17 11:17 AM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 56 usable; 40 candidates, 40 confirmed with real highs and lows.
+21 of 56 charts closed above their opening-range high by 11:17 AM:
+  10:20 AM  ENGI11     $50.75  range 50.28 to 50.72  +0.06% over
+  10:20 AM  FLRY3      $21.77  range 21.44 to 21.74  +0.14% over
+  10:20 AM  ITUB4      $38.46  range 38.26 to 38.43  +0.08% over
+  10:20 AM  RAIL3      $15.46  range 15.24 to 15.45  +0.06% over
+  10:20 AM  SMTO3      $15.87  range 15.69 to 15.76  +0.70% over
+  10:20 AM  UGPA3      $31.48  range 31.17 to 31.44  +0.13% over
+  10:20 AM  VALE3      $55.56  range 55.04 to 55.54  +0.04% over
+  10:25 AM  GGBR4      $24.14  range 23.60 to 23.93  +0.88% over
+  10:25 AM  GOAU4      $10.85  range 10.56 to 10.79  +0.56% over
+  10:25 AM  LREN3       $9.06  range 8.91 to 9.04  +0.22% over
+  10:25 AM  RDOR3      $36.53  range 36.22 to 36.51  +0.05% over
+  10:25 AM  USIM5       $4.87  range 4.71 to 4.85  +0.41% over
+  10:30 AM  RADL3      $17.02  range 16.51 to 16.97  +0.29% over
+  10:30 AM  SBSP3      $28.06  range 27.85 to 28.01  +0.18% over
+  10:35 AM  ITSA4      $12.75  range 12.68 to 12.74  +0.08% over
+  10:35 AM  MGLU3       $8.76  range 8.54 to 8.71  +0.57% over
+  10:35 AM  TIMS3      $21.50  range 21.24 to 21.44  +0.28% over
+  10:45 AM  EGIE3      $26.05  range 25.84 to 26.00  +0.19% over
+  10:55 AM  RECV3       $9.56  range 9.42 to 9.53  +0.31% over
+  11:00 AM  BRAV3      $10.85  range 10.65 to 10.84  +0.09% over
+  11:10 AM  VBBR3      $32.57  range 32.32 to 32.53  +0.12% over
+Wrote trader/watchlist.json (mode orb, 21 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
