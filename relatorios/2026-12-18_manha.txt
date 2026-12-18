@@ -1,0 +1,14 @@
+Horário de referência: 18/12/2026 11:17 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Fri 2026-12-18 11:17 AM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 57 usable; 22 candidates, 22 confirmed with real highs and lows.
+5 of 57 charts closed above their opening-range high by 11:17 AM:
+  10:25 AM  SUZB3      $47.16  range 46.37 to 47.08  +0.17% over
+  10:55 AM  AZZA3      $14.03  range 13.81 to 13.97  +0.43% over
+  11:05 AM  MBRF3      $18.70  range 18.54 to 18.67  +0.16% over
+  11:05 AM  RENT3      $28.60  range 28.32 to 28.58  +0.07% over
+  11:15 AM  SMTO3      $16.31  range 16.17 to 16.30  +0.06% over
+Wrote trader/watchlist.json (mode orb, 5 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
