@@ -1,0 +1,59 @@
+Horário de referência: 21/12/2026 11:18 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Mon 2026-12-21 11:18 AM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 70 usable (1 under the price / volume floor); 65 candidates, 65 confirmed with real highs and lows.
+50 of 70 charts closed above their opening-range high by 11:18 AM:
+  10:20 AM  AURE3      $11.97  range 11.88 to 11.95  +0.17% over
+  10:20 AM  B3SA3      $15.59  range 15.28 to 15.53  +0.39% over
+  10:20 AM  BBAS3      $15.27  range 15.03 to 15.16  +0.73% over
+  10:20 AM  BBDC4      $14.39  range 14.23 to 14.37  +0.14% over
+  10:20 AM  BPAC11     $55.16  range 54.15 to 54.93  +0.42% over
+  10:20 AM  CSAN3       $3.29  range 3.21 to 3.28  +0.30% over
+  10:20 AM  CSNA3       $2.77  range 2.72 to 2.76  +0.36% over
+  10:20 AM  CYRE3      $20.24  range 19.93 to 20.17  +0.35% over
+  10:20 AM  DIRR3       $9.49  range 9.39 to 9.47  +0.21% over
+  10:20 AM  ENEV3      $27.11  range 26.88 to 26.98  +0.48% over
+  10:20 AM  EQTL3      $35.51  range 34.98 to 35.36  +0.42% over
+  10:20 AM  EZTC3       $9.46  range 9.33 to 9.42  +0.42% over
+  10:20 AM  GOAU4      $11.06  range 10.94 to 11.05  +0.09% over
+  10:20 AM  ITSA4      $12.85  range 12.73 to 12.81  +0.31% over
+  10:20 AM  ITUB4      $38.87  range 38.52 to 38.83  +0.10% over
+  10:20 AM  LWSA3       $3.13  range 3.05 to 3.11  +0.64% over
+  10:20 AM  MOTV3      $15.91  range 15.77 to 15.88  +0.19% over
+  10:20 AM  MULT3      $27.95  range 27.60 to 27.90  +0.18% over
+  10:20 AM  POMO4       $3.10  range 3.05 to 3.09  +0.32% over
+  10:20 AM  RADL3      $16.27  range 16.00 to 16.23  +0.25% over
+  10:20 AM  RAIL3      $16.13  range 15.85 to 16.02  +0.69% over
+  10:20 AM  RAPT4       $3.69  range 3.62 to 3.67  +0.54% over
+  10:20 AM  SBSP3      $27.81  range 27.62 to 27.80  +0.04% over
+  10:20 AM  SLCE3      $17.53  range 17.26 to 17.51  +0.11% over
+  10:20 AM  TAEE11     $38.64  range 38.44 to 38.60  +0.10% over
+  10:20 AM  USIM5       $4.54  range 4.48 to 4.53  +0.22% over
+  10:25 AM  CMIG4      $11.31  range 11.22 to 11.30  +0.09% over
+  10:25 AM  CMIN3       $4.95  range 4.90 to 4.94  +0.20% over
+  10:25 AM  EGIE3      $26.18  range 25.95 to 26.17  +0.04% over
+  10:25 AM  ENGI11     $51.17  range 50.13 to 51.03  +0.27% over
+  10:25 AM  HAPV3       $5.94  range 5.66 to 5.92  +0.34% over
+  10:25 AM  RECV3       $9.78  range 9.47 to 9.77  +0.10% over
+  10:25 AM  SMFT3      $19.97  range 19.35 to 19.96  +0.05% over
+  10:25 AM  SMTO3      $16.47  range 16.07 to 16.46  +0.06% over
+  10:25 AM  TIMS3      $21.69  range 21.49 to 21.68  +0.05% over
+  10:25 AM  VAMO3       $2.73  range 2.68 to 2.72  +0.37% over
+  10:25 AM  YDUQ3      $10.05  range 9.88 to 10.03  +0.20% over
+  10:30 AM  AZZA3      $14.20  range 14.02 to 14.19  +0.07% over
+  10:30 AM  CURY3      $27.09  range 26.55 to 26.94  +0.56% over
+  10:30 AM  LREN3       $9.06  range 8.99 to 9.05  +0.11% over
+  10:30 AM  MGLU3       $9.12  range 8.81 to 9.08  +0.44% over
+  10:30 AM  RDOR3      $36.66  range 36.21 to 36.64  +0.05% over
+  10:30 AM  SAPR11     $34.04  range 33.87 to 34.02  +0.06% over
+  10:30 AM  TOTS3      $31.91  range 31.55 to 31.85  +0.19% over
+  10:35 AM  BRAV3      $10.91  range 10.51 to 10.85  +0.55% over
+  10:35 AM  SUZB3      $47.92  range 47.11 to 47.83  +0.19% over
+  10:40 AM  PETR4      $41.21  range 40.95 to 41.19  +0.05% over
+  10:40 AM  PRIO3      $56.45  range 55.47 to 56.43  +0.04% over
+  10:55 AM  ALUP11     $33.65  range 33.20 to 33.60  +0.15% over
+  11:05 AM  VIVT3      $35.66  range 35.40 to 35.62  +0.11% over
+Wrote trader/watchlist.json (mode orb, 50 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
