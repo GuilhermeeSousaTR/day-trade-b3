@@ -1,0 +1,32 @@
+Horário de referência: 22/12/2026 11:18 (Brasília).
+Dados do Yahoo gravados em dados: 82 de 88 ações.
+Não vieram: CPLE6, EMBR3, NEOE3, PETZ3, STBP3, ODPV3
+
+Opening-range breakout scan, Tue 2026-12-22 11:18 AM BRT: 15-minute range (10:00 to 10:15 AM), 5-minute bars, Yahoo.
+Fetched 82 of 82 charts; 41 usable (1 under the price / volume floor); 32 candidates, 32 confirmed with real highs and lows.
+23 of 41 charts closed above their opening-range high by 11:18 AM:
+  10:20 AM  ALUP11     $33.41  range 33.11 to 33.38  +0.09% over
+  10:20 AM  AURE3      $11.94  range 11.82 to 11.90  +0.34% over
+  10:20 AM  AZZA3      $13.96  range 13.75 to 13.94  +0.14% over
+  10:20 AM  BBSE3      $35.97  range 35.66 to 35.92  +0.14% over
+  10:20 AM  EGIE3      $26.08  range 25.90 to 26.04  +0.15% over
+  10:20 AM  RECV3      $10.35  range 10.12 to 10.28  +0.68% over
+  10:20 AM  VAMO3       $2.81  range 2.69 to 2.78  +1.08% over
+  10:25 AM  FLRY3      $22.07  range 21.79 to 22.05  +0.09% over
+  10:25 AM  PSSA3      $40.07  range 39.80 to 40.06  +0.02% over
+  10:25 AM  TAEE11     $38.95  range 38.64 to 38.84  +0.28% over
+  10:25 AM  UNIP6      $42.77  range 42.18 to 42.58  +0.45% over
+  10:30 AM  BBAS3      $14.88  range 14.69 to 14.82  +0.40% over
+  10:30 AM  CXSE3      $18.82  range 18.60 to 18.80  +0.11% over
+  10:30 AM  LWSA3       $3.09  range 3.06 to 3.08  +0.32% over
+  10:30 AM  USIM5       $4.51  range 4.45 to 4.50  +0.22% over
+  10:35 AM  SLCE3      $17.24  range 17.07 to 17.20  +0.23% over
+  10:40 AM  COGN3       $1.77  range 1.74 to 1.76  +0.57% over
+  10:40 AM  CURY3      $26.71  range 26.39 to 26.68  +0.11% over
+  10:40 AM  CYRE3      $20.05  range 19.81 to 20.04  +0.05% over
+  10:45 AM  SANB11     $26.65  range 26.37 to 26.61  +0.15% over
+  10:50 AM  ALOS3      $26.91  range 26.65 to 26.89  +0.07% over
+  10:50 AM  EZTC3       $9.46  range 9.33 to 9.45  +0.11% over
+  11:00 AM  DIRR3       $9.31  range 9.17 to 9.30  +0.11% over
+Wrote trader/watchlist.json (mode orb, 23 hits).
+A scan is a list of charts that match a rule, not a list of stocks to buy. Next: pick one chart, then /trader-news TICKER and /trader-entry TICKER.
